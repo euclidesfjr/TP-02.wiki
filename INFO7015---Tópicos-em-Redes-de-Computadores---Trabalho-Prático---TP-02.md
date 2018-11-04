@@ -22,6 +22,10 @@ Gráfico - Janela ------ Gráfico - Throughput ------ Relatório gerado pelas ex
 COMENTÁRIOS ......: Como pode ser observado nos links abaixo, este exercício gerou dois gráficos (Janela e Throughput), estes gráficos apresentam o comportamento das gerações que foram feitas da seguinte forma: - Geradas 20 Simulações para cada Janela, que foram escolhidas de 10 em 10 até 100 janelas, o qual apresentou o melhor resultado para a seguinte simulação entre todas: JANELA = 10 --- SIMULAÇÃO = 18 10-1-7-54 1.787 152.000 11.757 -- [[Relatório Oficial - gerado pelas simulações.]](https://drive.google.com/open?id=1OJHHnqdGiR7Nu7HqJuktDBJC8Ko7Dxmu) este resultado pode ser observado no link a seguir intitulado "Relatório gerado pelas execuções".
 Alguns pontos interessantes, foram possíveis detectar no momento das gerações, pois com a variação do tamanho da janela de congestionamento feita pelas sequências escolhidas, não obtive bons resultados (poderia até suavisar a curva), mas resolvi apresentá-la da forma natural para não descaracterizar o experimento, uma vez que me parece que aumenta o atraso da rede, mas, ainda assim, foi possível identificar a melhor janela (citada como Janela 10 com 18 simulações), uma vez que ela obteve o melhor Throughput da lista e também apresentou um Delay aceitável ao meu entendimento, frente aos outros resultados.
 
+**GRÁFICOS GERADOS PELO EXERCÍCIO**
+
+![Gráfico 1 - Power](https://drive.google.com/open?id=1rR8XdkoEas_v7g37Gki--yg_wG08pQ-l)    
+
 ***
 **Exercício de aquecimento B [40%]:** Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP.
     • Quão bem isso funciona? 
