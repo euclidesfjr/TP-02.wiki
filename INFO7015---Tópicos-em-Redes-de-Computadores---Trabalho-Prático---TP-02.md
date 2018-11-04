@@ -24,7 +24,7 @@ Alguns pontos interessantes, foram possíveis detectar no momento das gerações
 
 **GRÁFICOS GERADOS PELO EXERCÍCIO**
 
-[Gráfico 1 - Power](https://drive.google.com/open?id=1rR8XdkoEas_v7g37Gki--yg_wG08pQ-l)    
+[Gráfico 1 - Power](https://drive.google.com/open?id=1rR8XdkoEas_v7g37Gki--yg_wG08pQ-l)   ![Gráfico 2 - Throughput](https://drive.google.com/open?id=1WZ9POyeSp-qAKpxrqdVpkbmrrfqdNnfi) 
 
 ***
 **Exercício de aquecimento B [40%]:** Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP.
@@ -35,6 +35,8 @@ que o programa respeita o algoritmo AIMD, que o mecanismo de controle de congest
     1. Partida lenta (slow start – SS), onde a conexão TCP deve estar neste estado quando a janela de congestionamento for inferior ao limiar (threshold). Desta forma, cada confirmação que se obtiver do (ack) recebida em sequência o tamanho da janela de congestionamento é acrescido do tamanho do MSS, o que resulta da duplicação da janela de congestionamento a cada RTT (Round Trip Time);
     2. Deve haver uma prevenção de congestionamento (congestion avoidance – CA), onde a conexão TCP está neste estado quando a janela de congestinamento (congwin) for igual ou superior ao limiar (threshold), com isto, cada confirmação (ack) recebida em sequência, o tamanho da janela de congestionamento é acrescido. 
        Estas interações pode ser observadas durante as execuções, o qual definiu-se valores para alfa = 0.25; 0.5; 0.75; 1.15 e valores para beta = 0.125 acrescentando a cada 5 simulações + 0.15 até atingir o máximo que foi de 0.85. Um ponto importante a ser observado neste experimento, é que ao atingir o valor de beta = 0,85 na próxima iteração, o sistema gerou um timout exagerado e provocando a parada geral do sistema operacional. Isto ocorreu, em função das múltiplas interações automáticas via script. Honestamente não consegui tempo hábil para analisar e corrigir tal problema, mas minha suspeita foi que no momento em que o beta é >= 0,85 o sistema reduz drasticamente o timeout de 1000 para 1.15 é o meu maior beta e alfa. Acho que é um problema da solução proposta, talvez melhorar a Prevenção de Congestionamento para solucionar este problema, por este motivo que nos relatórios se apresentam beta de 0.25 até 0.85.
+
+RELATÓRIO GERADO PELO EXERCÍCIO - [[Relatório Oficial - gerado pelas simulações.]](https://drive.google.com/open?id=1dKBnXlP01d6AXHKW7QQwRjBzPjRWobUP)
 
 ***
     • Quais constantes você escolheu? 
