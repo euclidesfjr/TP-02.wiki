@@ -11,14 +11,11 @@ Esta é a documentação pertinete ao trabalho da disciplina denominado TP-02, b
 **Exercício de aquecimento A [10%]:** Varie o tamanho da janela fixa editando "controller.cc" para ver o que acontece.
     • Faça um gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95% à medida que você altera esse valor. 
 
-
 ***
-
     • Qual é o melhor tamanho de janela única que você pode encontrar para maximizar a potência (taxa de transferência/atraso)? 
 **RESPOSTA ...:** Para os meus experimentos, o melhor tamanho de janela única é = 10.
     
 ***
-
 • Quão repetíveis são as medições feitas com o mesmo tamanho de janela em várias execuções? 
 **RESPOSTA ...: **No meu experimento foi construído um shell script “gerar_exercA.sh” para que o sistema pudesse fazer suas repetições de simulação, neste caso foram feitas as seguintes repetições:
 Gráfico - Janela ------ Gráfico - Throughput ------ Relatório gerado pelas execuções.
@@ -26,7 +23,6 @@ COMENTÁRIOS ......: Como pode ser observado nos links abaixo, este exercício g
 Alguns pontos interessantes, foram possíveis detectar no momento das gerações, pois com a variação do tamanho da janela de congestionamento feita pelas sequências escolhidas, não obtive bons resultados (poderia até suavisar a curva), mas resolvi apresentá-la da forma natural para não descaracterizar o experimento, uma vez que me parece que aumenta o atraso da rede, mas, ainda assim, foi possível identificar a melhor janela (citada como Janela 10 com 18 simulações), uma vez que ela obteve o melhor Throughput da lista e também apresentou um Delay aceitável ao meu entendimento, frente aos outros resultados.
 
 ***
-
 **Exercício de aquecimento B [40%]:** Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP.
     • Quão bem isso funciona? 
 **RESPOSTA ...:** Para este exercício AIMD simples, foram feitas as implementações básicas para o funcionamento do sistema dentro do programa controller.cc, e através do shell script “gerar_exercB.sh” é que se pode fazer as simulações desejadas, cujas quais foram:
@@ -37,9 +33,8 @@ que o programa respeita o algoritmo AIMD, que o mecanismo de controle de congest
        Estas interações pode ser observadas durante as execuções, o qual definiu-se valores para alfa = 0.25; 0.5; 0.75; 1.15 e valores para beta = 0.125 acrescentando a cada 5 simulações + 0.15 até atingir o máximo que foi de 0.85. Um ponto importante a ser observado neste experimento, é que ao atingir o valor de beta = 0,85 na próxima iteração, o sistema gerou um timout exagerado e provocando a parada geral do sistema operacional. Isto ocorreu, em função das múltiplas interações automáticas via script. Honestamente não consegui tempo hábil para analisar e corrigir tal problema, mas minha suspeita foi que no momento em que o beta é >= 0,85 o sistema reduz drasticamente o timeout de 1000 para 1.15 é o meu maior beta e alfa. Acho que é um problema da solução proposta, talvez melhorar a Prevenção de Congestionamento para solucionar este problema, por este motivo que nos relatórios se apresentam beta de 0.25 até 0.85.
 
 ***
-
     • Quais constantes você escolheu? 
-RESPOSTA ...: As constantes escolhidas foram  alfa = 0.25; 0.5; 0.75; 1.15 e  Beta = 0.125; 0.25; 0.5; 0.75; 1.15 e o Timeout com um total de 100.
+**RESPOSTA ...:** As constantes escolhidas foram  alfa = 0.25; 0.5; 0.75; 1.15 e  Beta = 0.125; 0.25; 0.5; 0.75; 1.15 e o Timeout com um total de 100.
 
 ***
 
