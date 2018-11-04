@@ -24,7 +24,7 @@ Alguns pontos interessantes, foram possíveis detectar no momento das gerações
 
 **GRÁFICOS GERADOS PELO EXERCÍCIO**
 
-![Gráfico 1 - Power](https://drive.google.com/open?id=1rR8XdkoEas_v7g37Gki--yg_wG08pQ-l)    
+[Gráfico 1 - Power](https://drive.google.com/open?id=1rR8XdkoEas_v7g37Gki--yg_wG08pQ-l)    
 
 ***
 **Exercício de aquecimento B [40%]:** Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP.
